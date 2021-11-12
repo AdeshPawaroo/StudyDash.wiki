@@ -3,9 +3,8 @@
 * Express
 * React
 * Node.js
-## APIs
+* APIs
   * Google Calendar API
   * Spotify API
-    * sds
 
 # Technical Challenges
