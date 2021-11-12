@@ -4,7 +4,7 @@
 * React
 * Node.js
 ## APIs
-** Google Calendar API
-** Spotify API
+  * Google Calendar API
+  * Spotify API
 
 # Technical Challenges
