@@ -1,6 +1,6 @@
 ## Group Members & Work Breakdown
 
-Zayed Cheema- Project Lead
+Zayed Cheema- Project Lead <br>
 Adesh Pawaroo- Backend Lead
 Pierre Navarin- Frontend Lead
 Efren Bahena- Flex Lead
