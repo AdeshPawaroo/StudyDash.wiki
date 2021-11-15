@@ -7,12 +7,12 @@ Efren Bahena- Flex Lead <br>
 - Create user auth (All)
 - Set up models and routes (All)
 - Create validations (All)
-- Add calender API ()
+- Add calender API (Zayed)
 - Add spotify API (Efren)
 - Push to heroku (All)
 
 ### November 16
-- Implement Study clock ()
+- Implement Study clock (Zayed)
 - Working Reminder CRUD (Zayed)
 - Working flashcard CRUD (Adesh)
 - Add study playlist (Efren)
