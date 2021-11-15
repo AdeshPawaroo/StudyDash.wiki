@@ -1,5 +1,3 @@
-## Group Members & Work Breakdown
-
 Zayed Cheema- Project Lead <br>
 Adesh Pawaroo- Backend Lead <br>
 Pierre Navarin- Frontend Lead <br>
