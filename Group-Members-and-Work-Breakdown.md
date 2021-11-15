@@ -1,9 +1,9 @@
 ## Group Members & Work Breakdown
 
 Zayed Cheema- Project Lead <br>
-Adesh Pawaroo- Backend Lead
-Pierre Navarin- Frontend Lead
-Efren Bahena- Flex Lead
+Adesh Pawaroo- Backend Lead <br>
+Pierre Navarin- Frontend Lead <br>
+Efren Bahena- Flex Lead <br>
 
 ### November 15
 - Create user auth 
