@@ -4,23 +4,23 @@ Pierre Navarin- Frontend Lead <br>
 Efren Bahena- Flex Lead <br>
 
 ### November 15
-- Create user auth 
-- Set up models and routes
-- Create validations
-- Add calender API
-- Add spotify API
-- Push to heroku
+- Create user auth (All)
+- Set up models and routes (All)
+- Create validations (All)
+- Add calender API ()
+- Add spotify API (Efren)
+- Push to heroku (All)
 
 ### November 16
-- Implement Study clock
-- Working Reminder CRUD 
-- Working flashcard CRUD
-- Add study playlist
+- Implement Study clock ()
+- Working Reminder CRUD (Zayed)
+- Working flashcard CRUD (Adesh)
+- Add study playlist (Efren)
  
 ### November 17
-- Add study analytics
-- Add css styling
+- Add study analytics (Pierre)
+- Add css styling (All)
 
 ### November 18
-- Add finishing touches 
-- Create READ.ME
+- Add finishing touches (All)
+- Create READ.ME (All)
